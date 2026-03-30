@@ -1,0 +1,6 @@
+name = "bg-remover"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# Remove.bg API Key — 部署前设置
+# wrangler secret put REMOVEBG_API_KEY
